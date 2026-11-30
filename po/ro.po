@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-weather master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-weather/issues/\n"
-"POT-Creation-Date: 2026-02-01 08:18+0000\n"
-"PO-Revision-Date: 2026-02-01 11:45+0100\n"
+"POT-Creation-Date: 2026-03-12 19:37+0000\n"
+"PO-Revision-Date: 2026-11-30 21:14+0200\n"
 "Last-Translator: Antonio Marin <gnmer.6qxyg@slmail.me>\n"
 "Language-Team: Romanian <gnomero-list@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -20,24 +20,30 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
-"X-Generator: Gtranslator 48.0\n"
+"X-Generator: Gtranslator 51.0\n"
 "X-Project-Style: gnome\n"
+"X-DL-VCS-Web: https://gitlab.gnome.org/GNOME/gnome-weather/\n"
+"X-DL-Lang: ro\n"
+"X-DL-Module: gnome-weather\n"
+"X-DL-Branch: main\n"
+"X-DL-Domain: po\n"
+"X-DL-State: Translating\n"
 
 #: data/day-entry.ui:20
 msgid "Night"
-msgstr "Noapte"
+msgstr "Noaptea"
 
 #: data/day-entry.ui:33
 msgid "Morning"
-msgstr "Dimineață"
+msgstr "Dimineața"
 
 #: data/day-entry.ui:46
 msgid "Afternoon"
-msgstr "După-amiază"
+msgstr "După-amiaza"
 
 #: data/day-entry.ui:59
 msgid "Evening"
-msgstr "Seară"
+msgstr "Seara"
 
 #: data/org.gnome.Weather.desktop.in.in:3
 #: data/org.gnome.Weather.metainfo.xml.in.in:5 data/window.ui:82
@@ -126,7 +132,8 @@ msgid "Daily View"
 msgstr "Vedere pe zile"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Weather.metainfo.xml.in.in:486 src/app/window.ts:189
+#: data/org.gnome.Weather.metainfo.xml.in.in:486
+#: data/org.gnome.Weather.metainfo.xml.in.in:488 src/app/window.ts:189
 msgid "The GNOME Project"
 msgstr "Proiectul GNOME"
 
