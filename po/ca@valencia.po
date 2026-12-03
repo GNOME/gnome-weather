@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: gnome-weather master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-weather/issues/\n"
 "POT-Creation-Date: 2026-03-12 19:37+0000\n"
-"PO-Revision-Date: 2026-11-20 22:33+0000\n"
+"PO-Revision-Date: 2026-12-03 13:13+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bits\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.15.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: data/day-entry.ui:20
 msgid "Night"
@@ -30,7 +30,7 @@ msgstr "Matí"
 
 #: data/day-entry.ui:46
 msgid "Afternoon"
-msgstr "Vesprada"
+msgstr "Tarda"
 
 #: data/day-entry.ui:59
 msgid "Evening"
@@ -251,7 +251,12 @@ msgstr "%l∶%M %p"
 
 #: src/app/window.ts:186
 msgid "translator-credits"
-msgstr "Josep Sanchez Mesegue <papapep@gmx.com>"
+msgstr ""
+"Josep Sanchez Mesegue <papapep@gmx.com>\n"
+"Carles Ferrando Garcia <carles.ferrando@gnuescultura.eu>\n"
+"Miquel-Àngel Burgos i Fradeja <miquel.angel.burgos@gmail.com>\n"
+"Victor Dargallo <victordargallo@disroot.org>\n"
+"Xavi Ivars <xavi.ivars@gmail.com>"
 
 #: src/app/world.ts:73
 msgid "World view"
