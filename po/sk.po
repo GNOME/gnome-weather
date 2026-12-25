@@ -69,7 +69,7 @@ msgid ""
 "GVariant returned by gweather_location_serialize()."
 msgstr ""
 "Polohy zobrazené na mape sveta aplikácie Počasie prostredia GNOME. Každá "
-"hodnota reprezentuje GVariant vrátený službou gweather_location_serialize()."
+"hodnota je GVariant vrátený funkciou gweather_location_serialize()."
 
 #: data/org.gnome.Weather.gschema.xml:14
 msgid "The width of the main window."
@@ -92,7 +92,7 @@ msgid ""
 "A small application that allows you to monitor the current weather "
 "conditions for your city, or anywhere in the world."
 msgstr ""
-"Malá aplikácia, ktorá vám umožňuje sledovať aktuálne počasie vo vašom meste, "
+"Malá aplikácia, ktorá vám umožňuje sledovať aktuálne počasie vo vašom meste "
 "alebo kdekoľvek vo svete."
 
 #: data/org.gnome.Weather.metainfo.xml.in.in:14
@@ -101,7 +101,7 @@ msgid ""
 "for the current and next day, using various internet services."
 msgstr ""
 "Poskytuje prístup k podrobnej predpovedi až na 7 dní s hodinovými "
-"podrobnosťami pre aktuálny a nasledujúci deň prostredníctvom rozličných "
+"údajmi pre aktuálny a nasledujúci deň prostredníctvom rozličných "
 "internetových služieb."
 
 #: data/org.gnome.Weather.metainfo.xml.in.in:18
@@ -123,7 +123,8 @@ msgid "Daily View"
 msgstr "Denne"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Weather.metainfo.xml.in.in:486 src/app/window.ts:189
+#: data/org.gnome.Weather.metainfo.xml.in.in:486
+#: data/org.gnome.Weather.metainfo.xml.in.in:488 src/app/window.ts:189
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
 
@@ -176,7 +177,7 @@ msgstr "Vyhľadajte mesto alebo krajinu"
 # tooltip
 #: data/window.ui:73
 msgid "Refresh"
-msgstr "Obnoví"
+msgstr "Obnoviť"
 
 #: data/window.ui:87
 msgid "Main Menu"
